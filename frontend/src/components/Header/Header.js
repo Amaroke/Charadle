@@ -1,13 +1,12 @@
 import React from 'react';
 import logo from '../../assets/images/logo.png';
-import Cookies from 'js-cookie';
 import './header.css';
 
 function Header() {
 
     const handleSettingsButtonClick = () => {
-        Cookies.set('visitedBefore', '', { expires: 365 });
-        Cookies.set('isGameStart', '', { expires: 365 });
+        localStorage.setItem('visitedBefore', '');
+        localStorage.setItem('isGameStart', false);
         window.location.reload();
     };
 
