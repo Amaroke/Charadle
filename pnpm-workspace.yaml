@@ -2,3 +2,10 @@ allowBuilds:
   esbuild: false
   sharp: false
   unrs-resolver: false
+
+minimumReleaseAgeExclude:
+  - minimatch@11.0.12
+
+overrides:
+  "minimatch@>=7.0.0 <11.0.8": ^11.0.12
+  "@esbuild-kit/core-utils>esbuild": ^0.25.12
